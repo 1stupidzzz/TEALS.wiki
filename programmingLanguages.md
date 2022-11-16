@@ -15,7 +15,7 @@
 
  -Lua
 
- -[python](programming languages-python)
+ -[python](programminglanguages-python)
 
  -Julia 
 
